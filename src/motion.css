@@ -121,7 +121,7 @@
   background: var(--blue);
   transform: scaleX(var(--progress, 0));
   transform-origin: left;
-  z-index: 101;
+  z-index: 99;
   pointer-events: none;
 }
 @media (hover: hover) and (pointer: fine) {
